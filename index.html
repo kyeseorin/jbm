@@ -14,6 +14,7 @@
 <title>재방문</title>
 
 <link rel="stylesheet" href="style.css">
+
 </head>
 <body>
 
@@ -168,7 +169,7 @@
   <textarea
   id="ownerMemo"
   rows="1"
-  placeholder="예: 19층 1914호"
+  placeholder="예: 왕국빌라 1914호"
   style="height:46px; min-height:46px; box-sizing:border-box; padding:0 10px; line-height:44px; text-align:left; resize:none;"
 ></textarea>
 </div>
@@ -219,21 +220,39 @@
       <div class="page-heading">기록</div>
       <p class="page-description">저장한 방문 기록을 확인중</p>
     </section>
-
+   
+   <!-- 지도 화면 -->
+<section id="pageMap" class="page hidden">
+  <div id="revisitMap"></div>
+  <div id="mapStatus">지도를 불러오는 중입니다.</div>
+</section>
   </main>
 
-  <nav class="bottom-nav">
-    <button class="nav-button" data-page="pageAdd">
-      <span>＋</span>
-      추가
-    </button>
+<nav class="bottom-nav">
+  <button class="nav-button" data-page="pageAdd">
+    <span>👤+</span>
+    추가
+  </button>
 
-    <button class="nav-button active" data-page="pageRevisit">
-      <span>↻</span>
-      재방문
-    </button>
-  </nav>
+  <button class="nav-button active" data-page="pageRevisit">
+    <span>🏠</span>
+    재방문
+  </button>
 
-  <script src="script.js"></script>
+  <button class="nav-button" data-page="pageMap">
+    <span>📍</span>
+    지도
+  </button>
+</nav>
+
+<!-- 기존 자바스크립트 -->
+<!-- 카카오맵 지도 라이브러리 -->
+<script
+  src="https://dapi.kakao.com/v2/maps/sdk.js?appkey=c8049699d7027bc748f037f1a3c06b19&libraries=services">
+</script>
+
+<!-- 기존 자바스크립트 -->
+<script src="script.js"></script>
+ 
 </body>
 </html>
